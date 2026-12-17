@@ -19,7 +19,7 @@
 </p>
 
 <p align="left">
-  <img src="./spinning-torus-dark.gif" alt="spin" height="180" />
-  <img src="./prism-dispersion-dark.gif" alt="prism" height="180" />
-  <img src="./puzzle-cube-turns-1920x1080.gif" alt="puzzle cube" height="180" />
+  <img src="./spinning-torus-dark.gif" alt="spin" height="160" />
+  <img src="./prism-dispersion-dark.gif" alt="prism" height="160" />
+  <img src="./puzzle-cube-turns-1920x1080.gif" alt="puzzle cube" height="160" />
 </p>
