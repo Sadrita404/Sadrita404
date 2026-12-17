@@ -1,9 +1,9 @@
-
 ![ASCII art](./blackhole.svg)
+
+
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sadrita404&label=Profile%20views&color=0e75b6&style=flat" alt="sadrita404" /> </p>
 
-[<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sadrita404" alt="sadrita404" /></a> </p>
-](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=darkhub)
 
 
 ## [Portfolio Website ](https://www.sadrita.in/)
@@ -18,9 +18,8 @@
 <a href="https://instagram.com/sadrita_neogi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sadrita_neogi" height="30" width="40" /></a>
 </p>
 
----
-
-![prism](./prism-dispersion-dark.gif)
-
-
----
+<p align="left">
+  <img src="./spinning-torus-dark.gif" alt="spin" height="180" />
+  <img src="./prism-dispersion-dark.gif" alt="prism" height="180" />
+  <img src="./puzzle-cube-turns-1920x1080.gif" alt="puzzle cube" height="180" />
+</p>
