@@ -4,11 +4,7 @@
 
 [<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sadrita404" alt="sadrita404" /></a> </p>
 ](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=darkhub)
--  I’m currently learning **HTML, python, java script , C++,Sql, php , aws**
 
-- All of my projects are available at [https://github.com/Sadrita404](https://github.com/Sadrita404)
-
-- 📫 How to reach me **sadritaneogi@gmail.com**
 
 ## [Portfolio Website ](https://www.sadrita.in/)
 
@@ -24,7 +20,7 @@
 
 ---
 
-![prism](./prism-dispersion-light.gif)
+![prism](./prism-dispersion-dark.gif)
 
 
 ---
