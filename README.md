@@ -26,6 +26,5 @@
 
 ![prism](./prism-dispersion-light.gif)
 
-<img width="720" height="371" alt="prism-dispersion-light" src="https://github.com/user-attachments/assets/0f99e435-1372-4e18-9eab-57edec04cbc3" />
 
 ---
