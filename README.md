@@ -24,28 +24,8 @@
 
 ---
 
-# GitHub Stats:
+![prism](./prism-dispersion-light.gif)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sadrita404&" alt="sadrita404" /></p>
-
----
-
-<a href="https://heatmap.shymike.dev?id=29384&cell_size=22&padding=4&rounding=100&ranges=64%2C30%2C10&standalone=true" title="Click to view detailed data for each day!">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.shymike.dev?id=29384&cell_size=22&padding=4&rounding=100&ranges=64%2C30%2C10&theme=dark">
-        <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=29384&cell_size=22&padding=4&rounding=100&ranges=64%2C30%2C10&theme=light">
-    </picture>
-</a>
-
----
-
-**Member of World Organization of the Scout Movement(WOSM)**
-
-<img width="301" height="101" alt="image" src="https://github.com/user-attachments/assets/49281a06-ac47-4328-99cc-98d29894dfe0" />
-
----
-**Scout At The Bharat Scouts and Guides (BSG)**
-
-<img width="320" height="184" alt="image" src="https://github.com/user-attachments/assets/65fc8b3f-2eab-47f4-ad7e-5882069e55ad" />
+<img width="720" height="371" alt="prism-dispersion-light" src="https://github.com/user-attachments/assets/0f99e435-1372-4e18-9eab-57edec04cbc3" />
 
 ---
